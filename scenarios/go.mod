@@ -7,7 +7,7 @@ require (
 	github.com/faultvane/faultvane-go/store/mongodb v0.3.0
 	github.com/faultvane/faultvane-go/store/redis v0.3.0
 	github.com/faultvane/faultvane-go/store/sql v0.3.0
-	github.com/go-sql-driver/mysql v1.10.2
+	github.com/go-sql-driver/mysql v1.11.0
 	github.com/jackc/pgx/v5 v5.13.0
 	github.com/redis/go-redis/v9 v9.23.0
 	go.mongodb.org/mongo-driver/v2 v2.10.1
